@@ -1,0 +1,7 @@
+body {
+  background: url("../images/img.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: black;
+  margin: 0;
+  padding: 0;
+}
